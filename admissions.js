@@ -1,4 +1,32 @@
 const programsData = [
+        {
+    title: "Liaqat University of Medical and Health Science, Jamshoro",
+    subtitle: "CPSP Cources",
+    metaLeft: "Last Date to Apply:",
+    metaRight: "07-Dec-2026",
+    affiliatedHeading: "Affiliated Colleges",
+    affiliatedColleges: [
+      "Bilawal Medical College",
+      "Liaqat Institute of Health Sciences",
+      "Shaheed Mohtarma Benazir Bhutto Medical College",
+      "",
+      ""
+    ],
+    programHeading: "",
+    programs: [
+      "Infectious Diseases",
+      "Critical Care Medicine",
+      "Neonatal Paediatrics",
+      "Endocrinology and Diabetes",
+      "Interventional Cardiology",
+      "Breast Surgery",
+      "Urogynaecology", 
+      "Vitreoretinal Ophthalmology"
+    ],
+    campuses: "",
+    buttonText: "View Advertisement",
+    buttonLink: "https://epaper.dawn.com/Advt.php?StoryImage=21_11_2026_004_006"
+  },
     {
     title: "Liaqat University of Medical and Health Science, Jamshoro",
     subtitle: "MS Cources",
@@ -20,6 +48,7 @@ const programsData = [
       "Neurosurgery",
       "Ophthalmology",
       "Orthopaedics",
+      "Plastic Surgery",
       "Urology"
     ],
     campuses: "",
@@ -43,6 +72,7 @@ const programsData = [
     programs: [
       "Cardiology",
       "Gastroenterology",
+      "General Medicine",
       "Neulology",
       "Psychiatry",
       "Paediatrics",
