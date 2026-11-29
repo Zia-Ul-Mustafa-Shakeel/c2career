@@ -1,5 +1,31 @@
-
 const programsData = [
+    {
+    title: "Liaqat University of, Jamshoro",
+    subtitle: "MS Cources",
+    metaLeft: "Last Date to Apply:",
+    metaRight: "07-Dec-2026",
+    affiliatedHeading: "Affiliated Colleges",
+    affiliatedColleges: [
+      "Bilawal Medical College",
+      "Liaqat Institute of Health Sciences",
+      "Shaheed Mohtarma Benazir Bhutto Medical College",
+      "",
+      ""
+    ],
+    programHeading: "",
+    programs: [
+      "ENT",
+      "General Surgery",
+      "Gynaecology and Obstetrics",
+      "Neurosurgery",
+      "Ophthalmology",
+      "Orthopaedics",
+      "Urology"
+    ],
+    campuses: "",
+    buttonText: "View Advertisement",
+    buttonLink: "https://epaper.dawn.com/Advt.php?StoryImage=21_11_2026_004_006"
+  },
   {
     title: "Liaqat University of Medical and Health Science, Jamshoro",
     subtitle: "MD Cources",
