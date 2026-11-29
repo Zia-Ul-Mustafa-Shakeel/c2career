@@ -1,6 +1,6 @@
 const programsData = [
     {
-    title: "Liaqat University of, Jamshoro",
+    title: "Liaqat University of Medical and Health Science, Jamshoro",
     subtitle: "MS Cources",
     metaLeft: "Last Date to Apply:",
     metaRight: "07-Dec-2026",
