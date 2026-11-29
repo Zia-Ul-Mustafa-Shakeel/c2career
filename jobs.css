@@ -70,14 +70,14 @@
     }
 
     .card {
-      display: inline-block;
-      margin: 10px;
+      width: 100%;
+      margin: 0;
       background: var(--background-color);
       border-radius: 20px;
       box-shadow: var(--shadow-flat);
       border: 1px solid var(--border-subtle);
-      padding: 1.5rem;
-      width: 374px;
+      padding: 1rem;
+      border: 1px solid var(--contrast-background-color)
     }
 
     .navigation-bar {
@@ -255,4 +255,26 @@
       box-shadow:
         inset 4px 4px 8px var(--shadow-dark),
         inset -4px -4px 8px var(--shadow-light);
+    }
+
+    #jobs-container {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 24px;
+      max-width: 1200px;
+      margin: 0 auto;
+    }
+
+    /* 2 cards per row on tablets */
+    @media (max-width: 1024px) {
+      #jobs-container {
+        grid-template-columns: repeat(2, 1fr);
+      }
+    }
+
+    /* 1 card per row on mobile phones */
+    @media (max-width: 640px) {
+      #jobs-container {
+        grid-template-columns: 1fr;
+      }
     }
