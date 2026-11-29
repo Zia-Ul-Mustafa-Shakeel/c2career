@@ -1,34 +1,31 @@
 
 const programsData = [
   {
-    title: "",
-    subtitle: "",
+    title: "Liaqat University of Medical and Health Science, Jamshoro",
+    subtitle: "MD Cources",
     metaLeft: "Last Date to Apply:",
-    metaRight: "",
-    affiliatedHeading: "",
+    metaRight: "07-Dec-2026",
+    affiliatedHeading: "Affiliated Colleges",
     affiliatedColleges: [
-      "",
-      "",
-      "",
+      "Bilawal Medical College",
+      "Liaqat Institute of Health Sciences",
+      "Shaheed Mohtarma Benazir Bhutto Medical College",
       "",
       ""
     ],
     programHeading: "",
     programs: [
-      "",
-      "",
-      "",
-      "",
-      "",
-      "",
-      "",
-      "",
-      "",
-      ""
+      "Cardiology",
+      "Gastroenterology",
+      "Neulology",
+      "Psychiatry",
+      "Paediatrics",
+      "Forensic Medicine",
+      "Oral and Maxillofacial Surgery"
     ],
     campuses: "",
     buttonText: "View Advertisement",
-    buttonLink: "#"
+    buttonLink: "https://epaper.dawn.com/Advt.php?StoryImage=21_11_2026_004_006"
   },
 ];
 
