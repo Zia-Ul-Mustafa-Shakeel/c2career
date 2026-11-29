@@ -1,10 +1,4 @@
-    /* =========================================
-   INTERACTIVE ELEMENTS
-   ========================================= */
     :root {
-      /* =========================================
-        COLORS DEFINED
-      ========================================= */
       --contrast-background-color: #2b7a9e;
       --contrast-text-primary: #f1f5f9;
       --contrast-accent-color: #f59e0b;
@@ -18,11 +12,9 @@
       --accent-hover: #2563eb;
       --border-subtle: rgba(244, 249, 255, 0.35);
 
-      /* Shadow Colors */
       --shadow-light: #f4f9ff;
       --shadow-dark: #b6c0cf;
 
-      /* Shadow Elevations */
       --shadow-flat: 9px 9px 18px var(--shadow-dark),
         -9px -9px 18px var(--shadow-light);
       --shadow-small: 4px 4px 8px var(--shadow-dark),
@@ -30,20 +22,15 @@
       --shadow-large: 14px 14px 28px var(--shadow-dark),
         -14px -14px 28px var(--shadow-light);
 
-      /* Inset / Pressed Shadows */
       --shadow-pressed: inset 6px 6px 12px var(--shadow-dark),
         inset -6px -6px 12px var(--shadow-light);
       --shadow-pressed-small: inset 3px 3px 6px var(--shadow-dark),
         inset -3px -3px 6px var(--shadow-light);
 
-      /* Surface Gradients */
       --surface-gradient-convex: linear-gradient(145deg, #e5f0ff, #c1cad8);
       --surface-gradient-concave: linear-gradient(145deg, #c1cad8, #e5f0ff);
     }
 
-    /* =========================================
-   BASE STYLES
-   ========================================= */
     * {
       box-sizing: border-box;
     }
@@ -179,19 +166,37 @@
       text-align: justify;
     }
 
+    .row-item:nth-child(1) span:last-child {
+      display: -webkit-box;
+      -webkit-box-orient: vertical;
+      -webkit-line-clamp: 2;
+      line-clamp: 2;
+      overflow: hidden;
+      line-height: 1.2;
+      min-height: calc(1.2em * 2);
+      align-content: center;
+    }
+
+    .row-item:nth-child(2) span:last-child {
+      display: -webkit-box;
+      -webkit-box-orient: vertical;
+      -webkit-line-clamp: 2;
+      line-clamp: 2;
+      overflow: hidden;
+      line-height: 1.2;
+      min-height: calc(1.2em * 2);
+      align-content: center;
+    }
+
     .row-item:nth-child(3) span:last-child {
       display: -webkit-box;
       -webkit-box-orient: vertical;
       -webkit-line-clamp: 4;
-      /* Caps text at 4 lines with "..." */
       line-clamp: 4;
-      /* Standard property */
       overflow: hidden;
-
-      line-height: 1.4;
-      /* Set explicit line height */
-      min-height: calc(1.4em * 4);
-      /* Forces the block to always stay 4 lines tall */
+      line-height: 1.2;
+      min-height: calc(1.2em * 4);
+      align-content: center;
     }
 
     .row-list .row-item:nth-child(4) span:last-child {
@@ -217,7 +222,6 @@
       font-weight: 500;
     }
 
-    /* Full-Width Neumorphic CTA Button */
     .visit-btn {
       display: flex;
       justify-content: center;
