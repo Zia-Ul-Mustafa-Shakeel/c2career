@@ -1,4 +1,37 @@
 const jobsData = [
+    {
+    organization: "National Electric Power Regulatory Authority",
+    title: "Driver",
+    requirements: "Primary, Valid LTV Driving Licence, DOMICILE of Balocistan",
+    deadline: "Walk-In Interview 04-Dec-26",
+    location: "Islamabad",
+    vacancies: "01",
+    experience: "----",
+    ageLimit: "18--30 Years",
+    link: "https://epaper.dawn.com/Advt.php?StoryImage=29_11_2026_005_010"
+  },
+    {
+    organization: "National Electric Power Regulatory Authority",
+    title: "Security Guard",
+    requirements: "Primary, DOMICILE of Balocistan",
+    deadline: "Walk-In Interview 02-Dec-26",
+    location: "Islamabad",
+    vacancies: "01",
+    experience: "----",
+    ageLimit: "18--30 Years",
+    link: "https://epaper.dawn.com/Advt.php?StoryImage=29_11_2026_005_010"
+  },
+    {
+    organization: "National Electric Power Regulatory Authority",
+    title: "Aaya (Female On.y!",
+    requirements: "Primary, DOMICILE of Balocistan",
+    deadline: "Walk-In Interview 03-Dec-26",
+    location: "Islamabad",
+    vacancies: "01",
+    experience: "----",
+    ageLimit: "18--30 Years",
+    link: "https://epaper.dawn.com/Advt.php?StoryImage=29_11_2026_005_010"
+  },
   {
     organization: "National Electric Power Regulatory Authority",
     title: "Dispatch Rider",
