@@ -8,7 +8,7 @@ const jobsData = [
     vacancies: "01",
     experience: "----",
     ageLimit: "18--30 Years",
-    link: "<img src="nepra29-11.jpg">
+    link: "https://epaper.dawn.com/Advt.php?StoryImage=29_11_2026_005_010"
   },
 
 ];
