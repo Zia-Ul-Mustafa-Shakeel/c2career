@@ -3,7 +3,7 @@ const jobsData = [
     organization: "National Electric Power Regulatory Authority",
     title: "Dispatch Rider",
     requirements: "Matric, Valid Motorcycle Driving Licence, DOMICILE of Balocistan",
-    deadline: "01-Dec-26",
+    deadline: "Walk-In Interview 02-Dec-26",
     location: "Islamabad",
     vacancies: "01",
     experience: "----",
