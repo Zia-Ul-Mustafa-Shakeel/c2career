@@ -175,6 +175,8 @@
       line-height: 1.2;
       min-height: calc(1.2em * 2);
       align-content: center;
+      font-size: 1.2rem;
+      font-weight: 700;
     }
 
     .row-item:nth-child(2) span:last-child {
