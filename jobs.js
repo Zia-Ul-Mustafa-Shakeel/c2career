@@ -14,7 +14,7 @@ const jobsData = [
     organization: "National Electric Power Regulatory Authority",
     title: "Security Guard",
     requirements: "Primary, DOMICILE of Balocistan",
-    deadline: "Walk-In Interview 02-Dec-26",
+    deadline: "Walk-In Interview 03-Dec-26",
     location: "Islamabad",
     vacancies: "01",
     experience: "----",
