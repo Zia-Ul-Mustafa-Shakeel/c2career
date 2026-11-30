@@ -1,5 +1,28 @@
 const programsData = [
-                {
+    {
+    title: "Cadet College Petaro, Jamshoro",
+    subtitle: "Admissions 2027",
+    metaLeft: "Last Date to Apply:",
+    metaRight: "31-Dec-26",
+    affiliatedHeading: "Eligibility",
+    affiliatedColleges: [
+      "Matric System",
+      "Hyderabad and Federal Board",
+      "",
+      "",
+      ""
+    ],
+    programHeading: "",
+    programs: [
+      "Class VII",
+      "Class VIII",
+      "Class O-I"
+    ],
+    campuses: "",
+    buttonText: "View Advertisement",
+    buttonLink: "https://epaper.dawn.com/Advt.php?StoryImage=29_11_2026_005_009"
+  },
+    {
     title: "Liaqat University of Medical and Health Science, Jamshoro",
     subtitle: "FCPS Cources",
     metaLeft: "Last Date to Apply:",
