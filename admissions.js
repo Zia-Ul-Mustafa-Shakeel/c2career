@@ -8,8 +8,8 @@ const programsData = [
     affiliatedColleges: [
       "Matric System",
       "Hyderabad and Federal Board",
-      "",
-      "",
+      "and",
+      "Cambridge System",
       ""
     ],
     programHeading: "",
