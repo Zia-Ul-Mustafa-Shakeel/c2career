@@ -1,14 +1,14 @@
 const jobsData = [
   {
-    organization: "",
-    title: "",
-    requirements: "",
-    deadline: "",
-    location: "",
-    vacancies: "",
-    experience: "",
-    ageLimit: "",
-    link: ""
+    organization: "National Electric Power Regulatory Authority",
+    title: "Dispatch Rider",
+    requirements: "Matric, Valid Motorcycle Driving Licence",
+    deadline: "01-Dec-26",
+    location: "Islamabad",
+    vacancies: "01",
+    experience: "----",
+    ageLimit: "18--30 Years",
+    link: "<img src="nepra29-11.jpg">
   },
 
 ];
