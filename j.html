@@ -1,0 +1,475 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Job Listings</title>
+  <style>
+    :root {
+      --color-royalblue: #1A56A0;
+      --color-iceblue: #fbf3fa;
+      --color-goldenamber: #f4b41a;
+      --color-slategray: #67778d;
+      --color-white: #ffffff;
+      --color-charcolink: #1e293b;
+      --color-coolslate: #5a6577;
+      --color-frostgray: #e2e8f0;
+
+
+
+      --contrast-background-color: #2b7a9e;
+      --contrast-text-primary: #f1f5f9;
+      --contrast-accent-color: #f59e0b;
+      --contrast-accent-hover: #fbbf24;
+      --color-red: #dc2626;
+      --color-green: #2e7d32;
+      --background-color: #e6e9ef;
+      --text-primary: #2b3a55;
+      --text-secondary: #5c6f91;
+      --accent-color: #3b82f6;
+      --accent-hover: #2563eb;
+      --border-subtle: rgba(244, 249, 255, 0.35);
+
+      --shadow-light: #f4f9ff;
+      --shadow-dark: #b6c0cf;
+
+      --shadow-flat: 9px 9px 18px var(--shadow-dark),
+        -9px -9px 18px var(--shadow-light);
+      --shadow-small: 4px 4px 8px var(--shadow-dark),
+        -4px -4px 8px var(--shadow-light);
+      --shadow-large: 14px 14px 28px var(--shadow-dark),
+        -14px -14px 28px var(--shadow-light);
+
+      --shadow-pressed: inset 6px 6px 12px var(--shadow-dark),
+        inset -6px -6px 12px var(--shadow-light);
+      --shadow-pressed-small: inset 3px 3px 6px var(--shadow-dark),
+        inset -3px -3px 6px var(--shadow-light);
+
+      --surface-gradient-convex: linear-gradient(145deg, #e5f0ff, #c1cad8);
+      --surface-gradient-concave: linear-gradient(145deg, #c1cad8, #e5f0ff);
+    }
+
+    * {
+      box-sizing: border-box;
+    }
+
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+      background-color: var(--color-frostgray);
+      padding: 24px;
+      margin: 0;
+    }
+
+    #jobs-container {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 20px;
+      max-width: 1200px;
+      margin: 0 auto;
+      align-items: start;
+      /* Prevents cards in the same row from changing height */
+    }
+
+    @media (max-width: 1024px) {
+      #jobs-container {
+        grid-template-columns: repeat(2, 1fr);
+      }
+    }
+
+    @media (max-width: 768px) {
+      #jobs-container {
+        grid-template-columns: 1fr;
+      }
+    }
+
+    .card {
+      position: relative;
+      z-index: 1;
+      background: var(--color-white);
+      border-radius: 12px;
+      padding: 24px;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      border: 1px solid var(--color-royalblue)
+    }
+
+    /* Bring active card above neighboring cards when drawer opens */
+    .card.is-open {
+      z-index: 20;
+    }
+
+    .row-list {
+      display: flex;
+      flex-direction: column;
+      gap: 10px;
+    }
+
+    .row-item {
+      display: grid;
+      grid-template-columns: 90px 1fr;
+      align-items: start;
+      gap: 12px;
+      align-items: center;
+      font-size: 0.8rem;
+      font-weight: 500;
+      border-bottom: 1px solid var(--color-frostgray);
+      padding-bottom: 6px;
+    }
+
+    .row-item span:first-child {
+      font-weight: 500;
+      color: var(--color-royalblue);
+      white-space: nowrap;
+      font-size: 0.8rem;
+
+    }
+
+    .row-item span:last-child {
+      color: var(--color-charcolink);
+      text-align: left;
+      font-size: 0.8rem;
+      font-weight: 700;
+    }
+
+    /* Fix Organization (1st row) and Job Title (2nd row) to an exact 2-line height */
+    .row-list>.row-item:nth-child(-n+2)>span {
+      display: -webkit-box;
+      -webkit-box-orient: vertical;
+      -webkit-line-clamp: 2;
+      line-clamp: 2;
+      line-height: 1.4;
+      height: 2.8em;
+      /* line-height (1.4) × 2 lines = 2.8em */
+      overflow: hidden;
+    }
+
+    /* Labels ("Requirements:", "Location:", "Vacancies:", "Experience:", "Age Limit:") */
+    .collapsible-details .row-item span:first-child,
+    .collapsible-details .detail-item strong {
+      color: var(--color-royalblue);
+      /* Change label color here */
+      font-size: 0.8rem;
+      font-weight: 500;
+    }
+
+    /* Values (e.g., "BSCS / BSSE", "Islamabad", "04", "2 Years", "30 Years") */
+    .collapsible-details .row-item span:last-child,
+    .collapsible-details .detail-item {
+      color: var(--color-charcolink);
+      /* Change value color here */
+      font-size: 0.8rem;
+      font-weight: 700;
+    }
+
+
+    /* Bottom Action Row */
+    .card-actions {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 10px;
+      margin-top: 12px;
+    }
+
+    .visit-btn {
+      flex: 1;
+      text-align: center;
+      background-color: var(--color-royalblue);
+      color: var(--color-iceblue);
+      text-decoration: none;
+      padding: 6px 8px;
+      border-radius: 15px;
+      font-weight: 500;
+      font-size: 0.8rem;
+      transition: background-color 0.2s ease;
+    }
+
+    .visit-btn:hover {
+      background-color: var(--color-coolslate);
+    }
+
+    /* Compact Toggle Button on Bottom Right */
+    .toggle-btn {
+      background-color: var(--color-royalblue);
+      color: var(--color-iceblue);
+      border: 0;
+      border-radius: 15px;
+      padding: 6px 8px;
+      font-size: 0.8rem;
+      font-weight: 500;
+      cursor: pointer;
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      white-space: nowrap;
+      transition: background-color 0.2s ease;
+    }
+
+    .toggle-btn:hover {
+      background-color: var(--color-coolslate);
+
+    }
+
+    .arrow {
+      font-size: 0.5rem;
+      display: inline-block;
+      transform: rotate(-90deg);
+      transition: transform 0.3s ease;
+    }
+
+    .toggle-btn[aria-expanded="true"] .arrow {
+      transform: rotate(90deg);
+    }
+
+    /* Side Drawer positioned on the right of the card */
+    .collapsible-details {
+      position: absolute;
+      top: 0;
+      left: calc(100% + 10px);
+      width: 400px;
+      max-width: 0;
+      max-height: 420px;
+      overflow-y: auto;
+      overflow-x: hidden;
+      background: var(--color-frostgray);
+      border-radius: 12px;
+      box-shadow: 0 8px 24px rgba(0, 0, 0, 0.15);
+      border: 2px solid var(--color-goldenamber);
+      padding: 0;
+      opacity: 0;
+      pointer-events: none;
+      transition: max-width 0.3s ease, padding 0.3s ease, opacity 0.2s ease;
+    }
+
+    .collapsible-details.open {
+      max-width: 400px;
+      padding: 20px;
+      opacity: 1;
+      pointer-events: auto;
+    }
+
+    .details-grid {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 10px;
+      background: var(--color-frostgray);
+      padding: 15px;
+      border-radius: 10px;
+      margin-top: 0px;
+      font-size: 0.8rem;
+      color: var(--color-charcolink);
+    }
+
+    /* Mobile screens: expand vertically inside card */
+    @media (max-width: 768px) {
+      .collapsible-details {
+        position: static;
+        width: 100%;
+        max-width: 100%;
+        max-height: 0;
+        margin-top: 0;
+        box-shadow: none;
+        border: none;
+      }
+
+      .collapsible-details.open {
+        max-height: 500px;
+        margin-top: 10px;
+        padding: 10px 0 0 0;
+        border-top: 1px solid var(--background-color);
+      }
+    }
+  </style>
+</head>
+
+<body>
+
+  <div id="jobs-container"></div>
+
+  <script>
+    const jobsData = [
+      {
+        organization: "Liaqat University of Health Sciences Jomshoro",
+        title: "Software Developer software developerso software developer",
+        requirements: "BSCS / BSSE (16 Years Education)",
+        deadline: "December 18, 2026",
+        location: "Islamabad",
+        vacancies: "04",
+        experience: "2 Years",
+        ageLimit: "30 Years",
+        link: "#"
+      },
+      {
+        organization: "Ministry of IT & Telecom",
+        title: "Software Developer",
+        requirements: "BSCS / BSSE (16 Years Education)",
+        deadline: "December 18, 2026",
+        location: "Islamabad",
+        vacancies: "04",
+        experience: "2 Years",
+        ageLimit: "30 Years",
+        link: "#"
+      },
+      {
+        organization: "Ministry of IT & Telecom",
+        title: "Software Developer",
+        requirements: "BSCS / BSSE (16 Years Education)",
+        deadline: "December 18, 2026",
+        location: "Islamabad",
+        vacancies: "04",
+        experience: "2 Years",
+        ageLimit: "30 Years",
+        link: "#"
+      },
+      {
+        organization: "Ministry of IT & Telecom",
+        title: "Software Developer",
+        requirements: "BSCS / BSSE (16 Years Education)",
+        deadline: "December 18, 2026",
+        location: "Islamabad",
+        vacancies: "04",
+        experience: "2 Years",
+        ageLimit: "30 Years",
+        link: "#"
+      },
+      {
+        organization: "Ministry of IT & Telecom",
+        title: "Software Developer",
+        requirements: "BSCS / BSSE (16 Years Education)",
+        deadline: "December 18, 2026",
+        location: "Islamabad",
+        vacancies: "04",
+        experience: "2 Years",
+        ageLimit: "30 Years",
+        link: "#"
+      },
+      {
+        organization: "Ministry of IT & Telecom",
+        title: "Software Developer",
+        requirements: "BSCS / BSSE (16 Years Education)",
+        deadline: "December 18, 2026",
+        location: "Islamabad",
+        vacancies: "04",
+        experience: "2 Years",
+        ageLimit: "30 Years",
+        link: "#"
+      },
+      {
+        organization: "Ministry of IT & Telecom",
+        title: ["Software Developer", "Software Developer", "Software Developer"],
+        requirements: "BSCS / BSSE (16 Years Education)",
+        deadline: "December 18, 2026",
+        location: "Islamabad",
+        vacancies: "04",
+        experience: "2 Years",
+        ageLimit: "30 Years",
+        link: "#"
+      },
+
+      {
+        organization: "Federal Public Service Commission",
+        title: "Assistant Director",
+        requirements: "Master's / BS (2nd Division)",
+        deadline: "December 24, 2026",
+        location: "All Pakistan",
+        vacancies: "12",
+        experience: "Nil",
+        ageLimit: "28 Years",
+        link: "#"
+      },
+      {
+        organization: "National Engineering Services",
+        title: "Civil Engineer",
+        requirements: "BSc Civil Engineering (PEC Registered)",
+        deadline: "January 05, 2027",
+        location: "Lahore, Islamabad",
+        vacancies: "06",
+        experience: "3 Years",
+        ageLimit: "35 Years",
+        link: "#"
+      }
+    ];
+
+    const container = document.getElementById("jobs-container");
+
+    container.innerHTML = jobsData.map(job => `
+      <div class="card">
+        <div class="row-list">
+          <div class="row-item"><span>Organization:</span>
+            <span>${job.organization}</span>
+          </div>
+          <div class="row-item"><span>Job Title:</span>
+            <span>${job.title}</span>
+          </div>
+          <div class="row-item"><span>Deadline:</span>
+            <span>${job.deadline}</span>
+          </div>
+
+          <!-- Right-Side Collapsible Drawer -->
+          <div class="collapsible-details">
+            <div class="row-item"><span>Requirements:</span>
+              <span>${job.requirements}</span>
+            </div>
+            <div class="details-grid">
+              <div class="detail-item"><strong>Location:</strong><br>${job.location}</div>
+              <div class="detail-item"><strong>Vacancies:</strong><br>${job.vacancies || "----"}</div>
+              <div class="detail-item"><strong>Experience:</strong><br>${job.experience || "----"}</div>
+              <div class="detail-item"><strong>Age Limit:</strong><br>${job.ageLimit || "----"}</div>
+            </div>
+          </div>
+
+          <!-- Bottom Action Buttons -->
+          <div class="card-actions">
+            <a href="${job.link}" class="visit-btn" target="_blank" rel="noopener noreferrer">
+              View Advertisement <span>&#8599;</span>
+            </a>
+            <button class="toggle-btn" aria-expanded="false" onclick="toggleDetails(this)">
+              <span class="btn-text">Show Details</span>
+              <span class="arrow">▼</span>
+            </button>
+          </div>
+        </div>
+      </div>
+    `).join("");
+
+    function toggleDetails(button) {
+      const isExpanded = button.getAttribute("aria-expanded") === "true";
+      const currentCard = button.closest(".card");
+      const details = currentCard.querySelector(".collapsible-details");
+      const btnText = button.querySelector(".btn-text");
+
+      // Close any other open card drawers
+      document.querySelectorAll(".card.is-open").forEach(openCard => {
+        if (openCard !== currentCard) {
+          openCard.classList.remove("is-open");
+          openCard.querySelector(".collapsible-details").classList.remove("open");
+          const otherBtn = openCard.querySelector(".toggle-btn");
+          otherBtn.setAttribute("aria-expanded", "false");
+          otherBtn.querySelector(".btn-text").textContent = "Show Details";
+        }
+      });
+
+      // Toggle clicked card
+      button.setAttribute("aria-expanded", !isExpanded);
+      currentCard.classList.toggle("is-open", !isExpanded);
+      details.classList.toggle("open", !isExpanded);
+      btnText.textContent = isExpanded ? "Show Details" : "Hide Details";
+
+      // Auto-flip to the left side if card is near the right edge of the browser
+      if (!isExpanded && window.innerWidth > 768) {
+        const cardRect = currentCard.getBoundingClientRect();
+        if (window.innerWidth - cardRect.right < 340) {
+          details.style.left = "auto";
+          details.style.right = "calc(100% + 10px)";
+        } else {
+          details.style.left = "";
+          details.style.right = "";
+        }
+      }
+    }
+  </script>
+</body>
+
+</html>
