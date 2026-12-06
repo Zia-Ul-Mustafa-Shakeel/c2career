@@ -1,4 +1,17 @@
 const programsData = [
+    {
+    title: "Aitchison College",
+    subtitle: "Academic Year 2027-28",
+    metaLeft: "Last Date to Apply:",
+    metaRight: "31 Dec 2026",
+    affiliatedHeading: "",
+    affiliatedColleges: [],
+    programHeading: "Boarding Applications for",
+    programs: ["K1", "K2", "K3", "K4", "K5", "K6", "E2 (Grade 7)", "M1 (Grade 8)", "M2 (Grade 9)"],
+    campuses: "",
+    buttonText: "View Advertisement",
+    buttonLink: "https://epaper.dawn.com/Advt.php?StoryImage=06_12_2026_005_007"
+  },
                   {
     title: "University College Of Medicine and Dentistry UOL",
     subtitle: "PhD Programs",
