@@ -1,4 +1,26 @@
 const jobsData = [
+      {
+    organization: "Zarai Taraqiati Bank Limited",
+    title: "ManagerIFRS-9 Risk Analytics",
+    requirements: "BachelorDegree, Preferably (CA,ICMA, ACCA)",
+    deadline: "20-Dec-2026",
+    location: "",
+    vacancies: "01",
+    experience: "05 Years",
+    ageLimit: "45 Years",
+    link: "https://epaper.dawn.com/Advt.php?StoryImage=06_12_2026_002_007"
+  },
+      {
+    organization: "Zarai Taraqiati Bank Limited",
+    title: "Head OperationalRisk Unit",
+    requirements: "BachelorDegree",
+    deadline: "20-Dec-2026",
+    location: "",
+    vacancies: "01",
+    experience: "10 Years",
+    ageLimit: "50 Years",
+    link: "https://epaper.dawn.com/Advt.php?StoryImage=06_12_2026_002_007"
+  },
 /*  {
     organization: "",
     title: "",
