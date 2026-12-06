@@ -1,4 +1,56 @@
 const programsData = [
+                  {
+    title: "University College Of Medicine and Dentistry UOL",
+    subtitle: "PhD Programs",
+    metaLeft: "Last Date to Apply:",
+    metaRight: " 30 Dec 2026",
+    affiliatedHeading: "Eligibility Criteria",
+    affiliatedColleges: ["MBBS/ BDS or Equivalent and MPhil or Equivalent", "Permanent PMDC Registration", "Research Proposal Required"],
+    programHeading: "PhD Programs",
+    programs: ["Anatomy", "Pharmacology", "Science of Dental Materials"],
+    campuses: "",
+    buttonText: "View Advertisement",
+    buttonLink: "https://epaper.dawn.com/Advt.php?StoryImage=06_12_2026_002_003"
+  },
+              {
+    title: "University College Of Medicine and Dentistry UOL",
+    subtitle: "PhD Programs",
+    metaLeft: "Last Date to Apply:",
+    metaRight: " 30 Dec 2026",
+    affiliatedHeading: "Eligibility Criteria",
+    affiliatedColleges: ["MME or Equivalent Degree From PMDC/HEC Recognised University", "Research Proposal Required"],
+    programHeading: "PhD Programs",
+    programs: ["PhD in Medical Education"],
+    campuses: "",
+    buttonText: "View Advertisement",
+    buttonLink: "https://epaper.dawn.com/Advt.php?StoryImage=06_12_2026_002_003"
+  },
+          {
+    title: "University College Of Medicine and Dentistry UOL",
+    subtitle: "Master's Programs",
+    metaLeft: "Last Date to Apply:",
+    metaRight: " 30 Dec 2026",
+    affiliatedHeading: "Eligibility Criteria",
+    affiliatedColleges: ["All Health Professionals With 16 Years of Education, Graduates of MBBS, BDS, Pharmacy, Nursing, Physiotherapy, Psychology, and Related Disciplines"],
+    programHeading: "Master's Programs",
+    programs: ["MME Master of Science in Medical Education","MSc (IH) Master of Science in International Health"],
+    campuses: "",
+    buttonText: "View Advertisement",
+    buttonLink: "https://epaper.dawn.com/Advt.php?StoryImage=06_12_2026_002_003"
+  },
+      {
+    title: "University College Of Medicine and Dentistry UOL",
+    subtitle: "MPhil Programs",
+    metaLeft: "Last Date to Apply:",
+    metaRight: " 30 Dec 2026",
+    affiliatedHeading: "Eligibility Criteria",
+    affiliatedColleges: ["MBBS/BDS or Equivalent", "1 Year House Job", "Permanent PMDC Registration"],
+    programHeading: "MPhil Programs",
+    programs: ["Anatomy", "Pharmacology", "Chemical Pathology", "Haematology", "Oral Biology", "Science of Dental Materials"],
+    campuses: "",
+    buttonText: "View Advertisement",
+    buttonLink: "https://epaper.dawn.com/Advt.php?StoryImage=06_12_2026_002_003"
+  }
 /*  {
     title: "",
     subtitle: ",",
