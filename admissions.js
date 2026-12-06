@@ -1,4 +1,17 @@
 const programsData = [
+      {
+    title: "Sadiq Public School",
+    subtitle: "Admissions in All Grades",
+    metaLeft: "Last Date to Apply:",
+    metaRight: "23 Jan 2026",
+    affiliatedHeading: "Classes",
+    affiliatedColleges: ["K0I, K0II", "1, 2, 3, 4, 5, 6, 7, 8, 9", "O1(O Level Grade 8)", "O2 (Grade 9)", "O3 (Grade 10)"],
+    programHeading: "Written Test Details",
+    programs: ["Subjects: English, Urdu, Mathematics", "Venues: SPS Bahawalpur, Quetta, Karachi, Lahore, Islamabad, Peshawar", "Date: 30 Jan 2026", "Time 09:00 A.M."],
+    campuses: "",
+    buttonText: "View Advertisement",
+    buttonLink: "https://epaper.dawn.com/Advt.php?StoryImage=06_12_2026_005_008"
+  },
     {
     title: "Aitchison College",
     subtitle: "Academic Year 2027-28",
