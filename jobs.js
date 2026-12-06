@@ -20,7 +20,7 @@ const jobsData = [
     experience: "10 Years",
     ageLimit: "50 Years",
     link: "https://epaper.dawn.com/Advt.php?StoryImage=06_12_2026_002_007"
-  },
+  }
 /*  {
     organization: "",
     title: "",
