@@ -3,7 +3,7 @@ const programsData = [
     title: "Sadiq Public School",
     subtitle: "Admissions in All Grades",
     metaLeft: "Last Date to Apply:",
-    metaRight: "23 Jan 2026",
+    metaRight: "23 Jan 2027",
     affiliatedHeading: "Classes",
     affiliatedColleges: ["K0I, K0II", "1, 2, 3, 4, 5, 6, 7, 8, 9", "O1(O Level Grade 8)", "O2 (Grade 9)", "O3 (Grade 10)"],
     programHeading: "Written Test Details",
