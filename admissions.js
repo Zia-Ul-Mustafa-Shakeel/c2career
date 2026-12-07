@@ -138,6 +138,19 @@ Materials"],
 campuses: "",
 buttonText: "View Advertisement",
 buttonLink: "https://epaper.dawn.com/Advt.php?StoryImage=06_12_2026_002_003"
+},
+{
+title: "Yunus Emre Institute for Turkish Language (University of Karachi)",
+subtitle: "Turkish Language (One Year Certificate Course",
+metaLeft: "Last Date to Apply:",
+metaRight: "17 Dec 2026",
+affiliatedHeading: "Eligibility Criteria",
+affiliatedColleges: ["Matric / O Level With 45% Marks"],
+programHeading: "Fee Per Semester",
+programs: ["Morning Classes: 8000", "Weekend Classes: 12000"],
+campuses: "",
+buttonText: "View Advertisement",
+buttonLink: "https://epaper.dawn.com/Advt.php?StoryImage=06_12_2026_117_003"
 }
 /* {
 title: "",
