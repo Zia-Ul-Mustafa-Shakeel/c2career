@@ -8,7 +8,7 @@ const programsData = [
     affiliatedColleges: ["Faculty of Law", "Faculty of Nursing", "Faculty of Sciences", "Faculty of Pharmacy", "Faculty of Social Sciences", "Faculty of Arts and Architecture", "Faculty of Allied Health Sciences", "Faculty of Management Sciences", "Faculty of Languages and Literature", "Faculty of Information Technology", "Faculty of Engineering and Technology"],
     programHeading: "Entry Test and Interview",
     programs: ["03 Jan 2027"],
-    campuses: "",
+    campuses: "Lahore (Main Campus), Sargodha Campus",
     buttonText: "View Advertisement",
     buttonLink: "https://epaper.dawn.com/Advt.php?StoryImage=06_12_2026_153_007"
   },
