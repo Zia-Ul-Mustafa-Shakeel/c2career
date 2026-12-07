@@ -1,4 +1,5 @@
-const jobsData = [  {
+const jobsData = [  
+    {
     organization: "The Bank Of Punjab (BOP)",
     title: "Regional Business Heads Branch Banking Division (Consumer Banking Group)",
     requirements: "Bachelor's Degree, Preferably More Than 03 Years of Experience at Similar Role",
@@ -8,6 +9,17 @@ const jobsData = [  {
     experience: "09-12 Years of Banking",
     ageLimit: "55 Years",
     link: "https://epaper.dawn.com/Advt.php?StoryImage=06_12_2026_002_008"
+  },
+    {
+    organization: "Pakistan Security Printing Corporation (PVT) LTD",
+    title: "PSPC Leadership Induction Program (PLIP) Batch 04",
+    requirements: "16 Year of Education in Mechanical, Chemical, Electrical, Electronics, Textile, Polymer, Printing and Graphics, Computer System, Mechatronics, Industrial and Manufacturing Engineering, Chemistry, Applied Chemistry, Graphic Design, Fine Arts, Material Sciences or related Fields",
+    deadline: "20 Dec 2026",
+    location: "",
+    vacancies: "",
+    experience: "",
+    ageLimit: "26 Years, 03 Year Relaxation for Ex.Fata, Gilgit Baltistan, Balochistan and Azad Kashmir",
+    link: "https://epaper.dawn.com/Advt.php?StoryImage=06_12_2026_008_006"
   },
       {
     organization: "Zarai Taraqiati Bank Limited",
