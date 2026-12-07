@@ -53,7 +53,7 @@ const programsData = [
     buttonLink: "https://epaper.dawn.com/Advt.php?StoryImage=06_12_2026_116_004"
   },
   {
-    title: "Applied Economics Research Centre (University of Karachi)",
+    title: "Applied Economics Research Centre, University of Karachi",
     subtitle: "M.S / M.Phil Programme",
     metaLeft: "Last Date to Apply:",
     metaRight: "21 Dec 2026",
