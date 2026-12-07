@@ -17,7 +17,7 @@ const jobsData = [
     title: "Chief Supply Chain Management Officer",
     requirements: "Master Degree in Management Sciences Preferably in Supply Chain Management or Minimum 16 Years Degree in Electrical/Electronics Engineering",
     deadline: "20 Dec 2026",
-    location: "Multiple Locations",
+    location: "",
     vacancies: "",
     experience: "15 Years Including 03 Years of Relevant Experience",
     ageLimit: "55 Years",
