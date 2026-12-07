@@ -4,7 +4,7 @@ const jobsData = [
     organization: "The Bank Of Punjab (BOP)",
     title: "Regional Business Heads Branch Banking Division (Consumer Banking Group)",
     requirements: "Bachelor's Degree, Preferably More Than 03 Years of Experience at Similar Role",
-    deadline: "21 Dec 2026",
+    deadline: "21 Dec 2027",
     location: "Multiple Locations",
     vacancies: "",
     experience: "09-12 Years of Banking",
