@@ -1,17 +1,6 @@
 const jobsData = [  
     
     {
-    organization: "Islamabad Electric Supply Company",
-    title: "Chief Supply Chain Management Officer",
-    requirements: "Master Degree in Management Sciences Preferably in Supply Chain Management or Minimum 16 Years Degree in Electrical/Electronics Engineering",
-    deadline: "Within 15 Days From the Publication of Advertisement",
-    location: "Multiple Locations",
-    vacancies: "",
-    experience: "15 Years Including 03 Years of Relevant Experience",
-    ageLimit: "55 Years",
-    link: "https://epaper.dawn.com/Advt.php?StoryImage=06_12_2026_011_008"
-  },
-    {
     organization: "The Bank Of Punjab (BOP)",
     title: "Regional Business Heads Branch Banking Division (Consumer Banking Group)",
     requirements: "Bachelor's Degree, Preferably More Than 03 Years of Experience at Similar Role",
@@ -21,6 +10,18 @@ const jobsData = [
     experience: "09-12 Years of Banking",
     ageLimit: "60 Years",
     link: "https://epaper.dawn.com/Advt.php?StoryImage=06_12_2026_002_008"
+  },
+    
+    {
+    organization: "Islamabad Electric Supply Company",
+    title: "Chief Supply Chain Management Officer",
+    requirements: "Master Degree in Management Sciences Preferably in Supply Chain Management or Minimum 16 Years Degree in Electrical/Electronics Engineering",
+    deadline: "20 Dec 2026",
+    location: "Multiple Locations",
+    vacancies: "",
+    experience: "15 Years Including 03 Years of Relevant Experience",
+    ageLimit: "55 Years",
+    link: "https://epaper.dawn.com/Advt.php?StoryImage=06_12_2026_011_008"
   },
     {
     organization: "Pakistan Security Printing Corporation (PVT) LTD",
