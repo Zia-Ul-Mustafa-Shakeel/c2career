@@ -25,7 +25,20 @@ const programsData = [
     buttonText: "View Advertisement",
     buttonLink: "https://epaper.dawn.com/Advt.php?StoryImage=06_12_2026_008_008"
   },
-      
+        
+      {
+    title: "Dow University of Health Sciences",
+    subtitle: "BS Degree Program",
+    metaLeft: "Last Date to Apply:",
+    metaRight: "11 Jan 2027",
+    affiliatedHeading: "Programs",
+    affiliatedColleges: ["BS-HML Bachelor of Science in Healthcare Management and Leadership (4Year)", "BS-AF Bachelor of Science in Accounting and Finance (4Year)", "BBA Bachelor of Business Administration (4Year) "],
+    programHeading: "Aptitude Test",
+    programs: ["17 Jan 2027"],
+    campuses: "",
+    buttonText: "View Advertisement",
+    buttonLink: "https://epaper.dawn.com/Advt.php?StoryImage=06_12_2026_116_005"
+  },
       {
     title: "Dow University of Health Sciences",
     subtitle: "Postgraduate Degree Program",
