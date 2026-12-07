@@ -16,7 +16,7 @@ const programsData = [
     title: "Shaheed Benazir Bhutto Girls Cadet College Larkana",
     subtitle: "Grade VIII, Batch 07",
     metaLeft: "Last Date to Apply:",
-    metaRight: "11 Jan 2026",
+    metaRight: "11 Jan 2027",
     affiliatedHeading: "",
     affiliatedColleges: [""],
     programHeading: "Eligibility Criteria",
@@ -25,7 +25,19 @@ const programsData = [
     buttonText: "View Advertisement",
     buttonLink: "https://epaper.dawn.com/Advt.php?StoryImage=06_12_2026_008_008"
   },
-
+{
+    title: "Applied Economics Research Centre (University of Karachi)",
+    subtitle: "M.S / M.Phil Programme",
+    metaLeft: "Last Date to Apply:",
+    metaRight: "21 Dec 2026",
+    affiliatedHeading: "Eligibility Criteria",
+    affiliatedColleges: ["Masters/ 4 Year Bachelors Degree in Economics and Finance, Business Administration, Commerece, Mathematics, Statistics or Equivalant", "Admission Test and Interviews"],
+    programHeading: "Calendar of Events",
+    programs: ["Admission Test: 10 Jan 2027", "Interviews: 12 Jan 2027", "Display of Selected Candidates: 15 Jan 2027"],
+    campuses: "",
+    buttonText: "View Advertisement",
+    buttonLink: "https://epaper.dawn.com/Advt.php?StoryImage=06_12_2026_116_002"
+  },
 
     {
     title: "Aitchison College",
