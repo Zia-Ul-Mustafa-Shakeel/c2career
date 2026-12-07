@@ -1,4 +1,17 @@
 const programsData = [
+    {
+    title: "The University of Lahore",
+    subtitle: "Admissions Spring 2027",
+    metaLeft: "Last Date to Apply:",
+    metaRight: "02 Jan 2027",
+    affiliatedHeading: "Faculties",
+    affiliatedColleges: ["Faculty of Law", "Faculty of Nursing", "Faculty of Sciences", "Faculty of Pharmacy", "Faculty of Social Sciences", "Faculty of Arts and Architecture", "Faculty of Allied Health Sciences", "Faculty of Management Sciences", "Faculty of Languages and Literature", "Faculty of Information Technology", "Faculty of Engineering and Technology"],
+    programHeading: "Entry Test and Interview",
+    programs: ["03 Jan 2027"],
+    campuses: "",
+    buttonText: "View Advertisement",
+    buttonLink: "https://epaper.dawn.com/Advt.php?StoryImage=06_12_2026_153_007"
+  },
   {
     title: "Sadiq Public School",
     subtitle: "Admissions in All Grades",
