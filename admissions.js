@@ -12,6 +12,21 @@ const programsData = [
     buttonText: "View Advertisement",
     buttonLink: "https://epaper.dawn.com/Advt.php?StoryImage=06_12_2026_005_008"
   },
+                  {
+    title: "Shaheed Benazir Bhutto Girls Cadet College Larkana",
+    subtitle: "Grade VIII, Batch 07",
+    metaLeft: "Last Date to Apply:",
+    metaRight: "11 Jan 2026",
+    affiliatedHeading: "",
+    affiliatedColleges: [""],
+    programHeading: "Eligibility Criteria",
+    programs: ["Girls Appearing in The Annual Examination of Class VII are Also Eligible", "Candidates Must Have Passed or Likely to Pass Grade VII With a Minumum of 65% Marks", "Age Limit: 12-14 Years as on 01 April 2027"],
+    campuses: "",
+    buttonText: "View Advertisement",
+    buttonLink: "https://epaper.dawn.com/Advt.php?StoryImage=06_12_2026_008_008"
+  },
+
+
     {
     title: "Aitchison College",
     subtitle: "Academic Year 2027-28",
