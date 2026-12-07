@@ -25,6 +25,20 @@ const programsData = [
     buttonText: "View Advertisement",
     buttonLink: "https://epaper.dawn.com/Advt.php?StoryImage=06_12_2026_008_008"
   },
+      
+      {
+    title: "Dow University of Health Sciences",
+    subtitle: "Postgraduate Degree Program",
+    metaLeft: "Last Date to Apply:",
+    metaRight: "02 Jan 2027",
+    affiliatedHeading: "Programs",
+    affiliatedColleges: ["2 Year MBA (Master of Business Administration)", "1.5 Year MBA (Master of Business Administration)"],
+    programHeading: "Written Test",
+    programs: ["17 Jan 2027"],
+    campuses: "",
+    buttonText: "View Advertisement",
+    buttonLink: "https://epaper.dawn.com/Advt.php?StoryImage=06_12_2026_116_004"
+  },
 {
     title: "Applied Economics Research Centre (University of Karachi)",
     subtitle: "M.S / M.Phil Programme",
