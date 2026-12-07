@@ -1,5 +1,16 @@
 const jobsData = [
-
+{
+  "organization": "The Saifee Burhani University (SBU) and Saifee Hospital Trust",
+  "title": "Project Coordinator – Medical College (Planning Department)",
+  "requirements": "An MBBS or a bachelor's degree in healthcare administration, project management, business administration, architecture, engineering or a related discipline",
+  "deadline": "20-12-2026"
+  "location": "North Nazimabad, Karachi",
+  "vacancies": "",
+  "experience": "03 Years",
+  "ageLimit": "",
+  "link": "https://epaper.dawn.com/Advt.php?StoryImage=06_12_2026_117_002"
+},
+  
   {
     organization: "The Bank Of Punjab (BOP)",
     title: "Regional Business Heads Branch Banking Division (Consumer Banking Group)",
