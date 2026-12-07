@@ -36,7 +36,7 @@ const jobsData = [
   },
       {
     organization: "Zarai Taraqiati Bank Limited",
-    title: "ManagerIFRS-9 Risk Analytics",
+    title: "Manager IFRS-9 Risk Analytics",
     requirements: "BachelorDegree, Preferably (CA,ICMA, ACCA)",
     deadline: "20-Dec-2026",
     location: "",
