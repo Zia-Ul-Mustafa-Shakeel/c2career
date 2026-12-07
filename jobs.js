@@ -47,7 +47,7 @@ const jobsData = [
   },
       {
     organization: "Zarai Taraqiati Bank Limited",
-    title: "Head OperationalRisk Unit",
+    title: "Head Operational Risk Unit",
     requirements: "BachelorDegree",
     deadline: "20-Dec-2026",
     location: "",
