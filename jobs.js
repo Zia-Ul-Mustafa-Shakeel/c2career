@@ -100,6 +100,39 @@ const jobsData = [
     link: "https://epaper.dawn.com/Advt.php?StoryImage=06_12_2026_002_007"
   },
   {
+    organization: "Medicare Cardiac and General Hospital",
+    title: "Pharmacist/ Jr. Pharmacist ",
+    requirements: "Pharm-D",
+    deadline: "18 Dec 2026",
+    location: "Karachi",
+    vacancies: "",
+    experience: "1-2 Years",
+    ageLimit: "",
+    link: "https://epaper.dawn.com/Advt.php?StoryImage=06_12_2026_810_003"
+  },
+  {
+    organization: "Medicare Cardiac and General Hospital",
+    title: "Sonologist",
+    requirements: "MBBS, FCPS/MD/MCPS/DMRD pass or training completed",
+    deadline: "18 Dec 2026",
+    location: "Karachi",
+    vacancies: "",
+    experience: "Relevant",
+    ageLimit: "",
+    link: "https://epaper.dawn.com/Advt.php?StoryImage=06_12_2026_810_003"
+  },
+  {
+    organization: "Medicare Cardiac and General Hospital",
+    title: "Registrar/ RMO-Paediatrics",
+    requirements: "MBBS, FCPS/MD/MCPS/DMRD training completed with relevant experience",
+    deadline: "18 Dec 2026",
+    location: "Karachi",
+    vacancies: "",
+    experience: "Relevant",
+    ageLimit: "",
+    link: "https://epaper.dawn.com/Advt.php?StoryImage=06_12_2026_810_003"
+  },
+  {
     organization: "Balochistan Wheels Limited",
     title: "Retired SSG Commando for Security",
     requirements: "Matric and Mechanical Core",
