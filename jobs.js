@@ -98,6 +98,17 @@ const jobsData = [
     experience: "10 Years",
     ageLimit: "50 Years",
     link: "https://epaper.dawn.com/Advt.php?StoryImage=06_12_2026_002_007"
+  },
+  {
+    organization: "Balochistan Wheels Limited",
+    title: "Retired SSG Commando for Security",
+    requirements: "Matric and Mechanical Core",
+    deadline: "16 Dec 2026",
+    location: "Hub, Balochistan",
+    vacancies: "",
+    experience: "",
+    ageLimit: "",
+    link: "https://epaper.dawn.com/Advt.php?StoryImage=06_12_2026_810_004"
   }
   /* {
   organization: "",
