@@ -1,4 +1,5 @@
 const jobsData = [
+
       {
     organization: "HRSG Search And Advisory",
     title: "Managing Director",
@@ -20,6 +21,17 @@ const jobsData = [
     experience: "09-12 Years of Banking",
     ageLimit: "60 Years",
     link: "https://epaper.dawn.com/Advt.php?StoryImage=06_12_2026_002_008"
+  },
+        {
+    organization: "IBA Karachi",
+    title: "Director-Human Resources",
+    requirements: "Master's in Human Resource Management or equivalent degree",
+    deadline: "20 Dec 2026",
+    location: "Karachi",
+    vacancies: "01",
+    experience: "15 Years",
+    ageLimit: "",
+    link: "https://epaper.dawn.com/Advt.php?StoryImage=06_12_2026_810_005"
   },
   {
     organization: "Jamshoro Power Company Limited",
