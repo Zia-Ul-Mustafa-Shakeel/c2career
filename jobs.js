@@ -2,13 +2,13 @@ const jobsData = [
     {
     organization: "Jamshoro Power Company Limited",
     title: "Chief Executive Officer",
-    requirements: "Bachelor degree in Engineering (Electrical/Electronics/Mechanical/Mechatronics)", "Master's Degree (Business/Management/Public Admin/Commerce)",
-    deadline: "",
+    requirements: "Bachelor degree in Engineering (Electrical/Electronics/Mechanical/Mechatronics)", "Master's Degree (Business/Management/Public Admin/Commerce)", "Member of a recognised body of Professional Accountants(ICAP/ICMAP)",
+    deadline: "20 Dec 2026",
     location: "",
     vacancies: "",
     experience: "",
-    ageLimit: "",
-    link: "#"
+    ageLimit: "62 Years",
+    link: "https://epaper.dawn.com/Advt.php?StoryImage=06_12_2026_810_006"
   },
   {
     organization: "The Bank Of Punjab (BOP)",
