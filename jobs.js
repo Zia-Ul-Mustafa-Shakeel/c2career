@@ -2,7 +2,7 @@ const jobsData = [
     {
     organization: "Jamshoro Power Company Limited",
     title: "Chief Executive Officer",
-    requirements: "Bachelor degree in Engineering (Electrical/Electronics/Mechanical/Mechatronics)", "Master's Degree (Business/Management/Public Admin/Commerce)", "Member of a recognised body of Professional Accountants(ICAP/ICMAP)",
+    requirements: "Bachelor degree in Engineering (Electrical/Electronics/Mechanical/Mechatronics) OR Master's Degree (Business/Management/Public Admin/Commerce) OR Member of a recognised body of Professional Accountants(ICAP/ICMAP)",
     deadline: "20 Dec 2026",
     location: "",
     vacancies: "",
