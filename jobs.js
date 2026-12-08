@@ -1,4 +1,15 @@
 const jobsData = [
+    {
+    organization: "Jamshoro Power Company Limited",
+    title: "Chief Executive Officer",
+    requirements: "Bachelor degree in Engineering (Electrical/Electronics/Mechanical/Mechatronics)", "Master's Degree (Business/Management/Public Admin/Commerce)",
+    deadline: "",
+    location: "",
+    vacancies: "",
+    experience: "",
+    ageLimit: "",
+    link: "#"
+  },
   {
     organization: "The Bank Of Punjab (BOP)",
     title: "Regional Business Heads Branch Banking Division (Consumer Banking Group)",
