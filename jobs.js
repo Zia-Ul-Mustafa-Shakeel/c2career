@@ -1,14 +1,14 @@
 const jobsData = [
-    {
-    organization: "Jamshoro Power Company Limited",
-    title: "Chief Executive Officer",
-    requirements: "Bachelor degree in Engineering (Electrical/Electronics/Mechanical/Mechatronics) OR Master's Degree (Business/Management/Public Admin/Commerce) OR Member of a recognised body of Professional Accountants(ICAP/ICMAP)",
-    deadline: "20 Dec 2026",
-    location: "",
+      {
+    organization: "HRSG Search And Advisory",
+    title: "Managing Director",
+    requirements: "Bachelor degree and/or postgraduate qualification in Engineering, Geosciences, Management or related discipline. ",
+    deadline: "21 Dec 2026",
+    location: "Abu Dhabi, UAE",
     vacancies: "",
-    experience: "",
-    ageLimit: "62 Years",
-    link: "https://epaper.dawn.com/Advt.php?StoryImage=06_12_2026_810_006"
+    experience: "20 Years",
+    ageLimit: "",
+    link: "https://epaper.dawn.com/Advt.php?StoryImage=06_12_2026_810_008"
   },
   {
     organization: "The Bank Of Punjab (BOP)",
@@ -20,6 +20,17 @@ const jobsData = [
     experience: "09-12 Years of Banking",
     ageLimit: "60 Years",
     link: "https://epaper.dawn.com/Advt.php?StoryImage=06_12_2026_002_008"
+  },
+  {
+    organization: "Jamshoro Power Company Limited",
+    title: "Chief Executive Officer",
+    requirements: "Bachelor degree in Engineering (Electrical/Electronics/Mechanical/Mechatronics) OR Master's Degree (Business/Management/Public Admin/Commerce) OR Member of a recognised body of Professional Accountants(ICAP/ICMAP)",
+    deadline: "20 Dec 2026",
+    location: "",
+    vacancies: "",
+    experience: "",
+    ageLimit: "62 Years",
+    link: "https://epaper.dawn.com/Advt.php?StoryImage=06_12_2026_810_006"
   },
 {
   "organization": "The Saifee Burhani University (SBU) and Saifee Hospital Trust",
