@@ -1,5 +1,48 @@
 const jobsData = [
-
+  {
+    organization: "Fazaia Ruth Pfau Medical College",
+    title: "Resident Medical Officer (FRPMC teaching hospitals)",
+    requirements: "As per PM&DC requirements",
+    deadline: "21 Dec 2026",
+    location: "Karachi",
+    vacancies: "",
+    experience: "",
+    ageLimit: "",
+    link: "https://epaper.dawn.com/Advt.php?StoryImage=06_12_2026_810_001"
+  },
+  {
+    organization: "Fazaia Ruth Pfau Medical College",
+    title: "Demonstrator (Basic Medical Sciences)",
+    requirements: "As per PM&DC requirements",
+    deadline: "21 Dec 2026",
+    location: "Karachi",
+    vacancies: "",
+    experience: "",
+    ageLimit: "",
+    link: "https://epaper.dawn.com/Advt.php?StoryImage=06_12_2026_810_001"
+  },
+  {
+    organization: "Fazaia Ruth Pfau Medical College",
+    title: "Senior Registrar (PAEDS, MEDICINE, SURGERY)",
+    requirements: "As per PM&DC requirements",
+    deadline: "21 Dec 2026",
+    location: "Karachi",
+    vacancies: "",
+    experience: "",
+    ageLimit: "",
+    link: "https://epaper.dawn.com/Advt.php?StoryImage=06_12_2026_810_001"
+  },
+  {
+    organization: "Fazaia Ruth Pfau Medical College",
+    title: "Assistant Professor (ENT)",
+    requirements: "As per PM&DC requirements",
+    deadline: "21 Dec 2026",
+    location: "Karachi",
+    vacancies: "",
+    experience: "",
+    ageLimit: "",
+    link: "https://epaper.dawn.com/Advt.php?StoryImage=06_12_2026_810_001"
+  },
       {
     organization: "HRSG Search And Advisory",
     title: "Managing Director",
