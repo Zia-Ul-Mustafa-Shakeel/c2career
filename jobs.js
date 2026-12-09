@@ -3,7 +3,7 @@ const jobsData = [
     organization: "HRSG",
     title: "General Manager Exploration and Core Business Development",
     requirements: "Bachelor's degree or Master's degree in Geosciences",
-    deadline: "",
+    deadline: "21 Dec 2026",
     location: "Islamabad",
     vacancies: "",
     experience: "19 Years",
