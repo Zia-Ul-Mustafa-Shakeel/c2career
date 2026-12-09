@@ -1,4 +1,15 @@
 const jobsData = [
+    {
+    organization: "HRSG",
+    title: "General Manager Exploration and Core Business Development",
+    requirements: "Bachelor's degree or Master's degree in Geosciences",
+    deadline: "",
+    location: "Islamabad",
+    vacancies: "",
+    experience: "19 Years",
+    ageLimit: "",
+    link: "https://epaper.dawn.com/Advt.php?StoryImage=06_12_2026_810_007"
+  },
   {
     organization: "Fazaia Ruth Pfau Medical College",
     title: "Resident Medical Officer (FRPMC teaching hospitals)",
