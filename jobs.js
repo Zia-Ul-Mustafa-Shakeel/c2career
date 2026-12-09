@@ -2,11 +2,11 @@ const jobsData = [
   {
     organization: "Fazaia Ruth Pfau Medical College",
     title: "Resident Medical Officer (FRPMC teaching hospitals)",
-    requirements: "As per PM&DC requirements",
+    requirements: "House Job With 01 Year Experience",
     deadline: "21 Dec 2026",
     location: "Karachi",
     vacancies: "",
-    experience: "",
+    experience: "01 Year",
     ageLimit: "",
     link: "https://epaper.dawn.com/Advt.php?StoryImage=06_12_2026_810_001"
   },
