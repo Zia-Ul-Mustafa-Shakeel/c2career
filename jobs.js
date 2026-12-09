@@ -76,6 +76,72 @@ const jobsData = [
     ageLimit: "60 Years",
     link: "https://epaper.dawn.com/Advt.php?StoryImage=06_12_2026_002_008"
   },
+  {
+    organization: "National Institute of Cardiovascular Diseases",
+    title: "Trainee Cathlab Technician",
+    requirements: "BS MT (Cardiovascular Sciences)",
+    deadline: "20 Dec 2026",
+    location: "Karachi",
+    vacancies: "",
+    experience: "",
+    ageLimit: "28 Years",
+    link: "https://epaper.dawn.com/Advt.php?StoryImage=06_12_2026_809_004"
+  },
+  {
+    organization: "National Institute of Cardiovascular Diseases",
+    title: "Trainee Respiratory Therapist",
+    requirements: "BS MT (Respiratory Therapy and Critical Care",
+    deadline: "20 Dec 2026",
+    location: "Karachi",
+    vacancies: "",
+    experience: "",
+    ageLimit: "28 Years",
+    link: "https://epaper.dawn.com/Advt.php?StoryImage=06_12_2026_809_004"
+  },
+  {
+    organization: "National Institute of Cardiovascular Diseases",
+    title: "Librarian",
+    requirements: "Bachelor of Library and Information Sciences",
+    deadline: "20 Dec 2026",
+    location: "Karachi",
+    vacancies: "",
+    experience: "04-05 Years",
+    ageLimit: "28 Years",
+    link: "https://epaper.dawn.com/Advt.php?StoryImage=06_12_2026_809_004"
+  },
+  {
+    organization: "National Institute of Cardiovascular Diseases",
+    title: "Nursing Supervisor",
+    requirements: "BScN",
+    deadline: "Through NTS",
+    location: "Karachi",
+    vacancies: "",
+    experience: "03 Years",
+    ageLimit: "28 Years",
+    link: "https://epaper.dawn.com/Advt.php?StoryImage=06_12_2026_809_004"
+  },
+  {
+    organization: "National Institute of Cardiovascular Diseases",
+    title: "Senior Registrar",
+    requirements: "As per PM&DC rules and regulations",
+    deadline: "20 Dec 2026",
+    location: "Karachi",
+    vacancies: "",
+    experience: "",
+    ageLimit: "35 Years",
+    link: "https://epaper.dawn.com/Advt.php?StoryImage=06_12_2026_809_004"
+  },
+  {
+    organization: "National Institute of Cardiovascular Diseases",
+    title: "Assistant Professor",
+    requirements: "As per PM&DC rules and regulations",
+    deadline: "20 Dec 2026",
+    location: "Karachi",
+    vacancies: "",
+    experience: "",
+    ageLimit: "40 Years",
+    link: "https://epaper.dawn.com/Advt.php?StoryImage=06_12_2026_809_004"
+  },
         {
     organization: "IBA Karachi",
     title: "Director-Human Resources",
